@@ -1,0 +1,5 @@
+com/tetris/Shape$Tetrominoe.class
+com/tetris/Tetris.class
+com/tetris/Shape.class
+com/tetris/Board.class
+com/tetris/Board$TAdapter.class
